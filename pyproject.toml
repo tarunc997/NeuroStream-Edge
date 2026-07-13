@@ -10,7 +10,7 @@ readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
 authors = [
-    { name = "NeuroStream-Edge Contributors" },
+    { name = "Tarun Chilkur" },
 ]
 keywords = [
     "biosignal",
@@ -50,8 +50,9 @@ dev = [
 ]
 
 [project.urls]
-Documentation = "https://github.com/neurostream-edge/neurostream-edge"
-Repository = "https://github.com/neurostream-edge/neurostream-edge"
+Documentation = "https://github.com/tarunc997/NeuroStream-Edge"
+Repository = "https://github.com/tarunc997/NeuroStream-Edge"
+Issues = "https://github.com/tarunc997/NeuroStream-Edge/issues"
 
 [tool.setuptools.packages.find]
 include = ["neurostream*"]
